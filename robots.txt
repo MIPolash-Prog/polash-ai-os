@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /designs/
 
 Sitemap: https://mipolash-prog.github.io/polash-ai-os/sitemap.xml
