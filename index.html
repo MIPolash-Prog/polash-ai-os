@@ -4436,6 +4436,7 @@
                     <a href="#blog">Insights</a>
                     <a href="#tools">AI Tools</a>
                     <a href="#settings">Settings</a>
+                    <a href="designs/">12 Designs</a>
                     <a href="privacy-policy.html">Privacy</a>
                     <a href="https://github.com/MIPolash-Prog" target="_blank" rel="noopener">GitHub</a>
                     <a href="https://www.fiverr.com/website1_1" target="_blank" rel="noopener">Fiverr</a>
@@ -6864,6 +6865,7 @@
                         h += '<button class="nav-item" data-route="' + it.r + '" title="' + esc(t(it.r)) + '" onclick="go(\'' + it.r + "');closeSidebar()\">" + icon(it.i) + "<span>" + esc(t(it.r)) + "</span>" + (it.badge ? '<span class="nav-badge">' + it.badge + "</span>" : "") + "</button>"
                     })
                 });
+                h = '<a class="nav-item" href="designs/" title="12 designs" style="text-decoration:none;margin-bottom:8px;border:1px solid rgba(246,196,83,.45);background:linear-gradient(100deg,rgba(246,196,83,.16),rgba(34,211,238,.12))">' + icon("spark") + "<span>12 Designs</span><span class=\"nav-badge\">NEW</span></a>" + h;
                 $el("#navScroll").innerHTML = h;
                 const mn = [];
                 NAV.forEach(function(g) {
@@ -6874,7 +6876,8 @@
                         })
                     })
                 });
-                $el("#mobileNav").innerHTML = mn.map(function(it) {
+                var designLink = '<a class="mn" href="designs/" style="text-decoration:none;border:1px solid rgba(246,196,83,.45)">' + icon("spark", 20) + "<span>12 Designs</span></a>";
+                $el("#mobileNav").innerHTML = designLink + mn.map(function(it) {
                     return '<button class="mn" data-route="' + it.r + '" onclick="go(\'' + it.r + "')\">" + icon(it.i, 20) + "<span>" + esc(t(it.r)) + "</span></button>"
                 }).join("");
                 markActive(currentRoute)
